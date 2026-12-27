@@ -1,0 +1,299 @@
+{
+  "repo_name": "bdeea-larafonts",
+  "repo_author": "Muhamed",
+  "repo_icon": "https://github.com/mohamed2014arrass-cyber.png",
+  "fonts": [
+    {
+      "name": "الصمت الديواني + Falgrove Alsamt Diwani Falgrove",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/AlsamtDiwani-Falgrove.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "القاهرة Cairo Arabic English",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Cairo-Arabic-English.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "فورما دي جي آر Forma DJR Arabic Text Regular",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Forma-DJR-Arabic-Text-Regular.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "فيصل مجاني faisal free",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/faisal-free.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "وفا M Unicode Wafa",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/M-Unicode-Wafa.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "كاكست Kacst Art",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Kacst-Art.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "بي تيار B Titr",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/B-Titr.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "نوال MO Nawel",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/MO-Nawel.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "الشرق صغير Al Shark Title Light",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Al-Shark-Title-Light.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "قناة الاخبارية السعودية Al Ekbariah Font",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Al-Ekbariah-Font.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "العربية مميز مجانا al arabeh",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/al-arabeh.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "اس سي دبي SC DUBAI",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/SC-DUBAI.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "قناة الشارقة SC SHARJAH",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/SC-SHARJAH.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "الجزيرة بولد Al Jazeera Arabic Bold",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Al-Jazeera-Arabic-Bold.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "الجزيرة Al Jazeera Arabic Regular",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Al-Jazeera-Arabic-Regular.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "الصمت الديواني مميز alsamt diwani",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/alsamt-diwani.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "ارسلان وسام (A) Arslan Wessam B",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/A-Arslan-Wessam-B.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "المواش Al Mawash Bold",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Al-Mawash-Bold.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "بي ارابيا B Arabic Style",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/B-Arabic-Style.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "فارانز B Farnaz",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/B-Farnaz.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "كامران B Kamran",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/B-Kamran.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "نسيم B Nasim Bold",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/B-Nasim-Bold.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "متقن دائرة Motken daeira",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Motken-daeira.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "الشارقة ae Sharjah",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/ae-Sharjah.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "هاني ae Hani",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/ae-Hani.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "دمنه Dimnah",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Dimnah.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "المنظومة ae Al Manzomah",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/ae-Al-Manzomah.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "البسام مميز HS AlBasim A",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/HS-AlBasim-A.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "عقيق Ara Aqeeq Bold",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Ara-Aqeeq-Bold.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "امين مود Amine mod Bold",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Amine-mod-Bold.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "جي ثمين GE Thameen DemiBold",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/GE-Thameen-DemiBold.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "عربي اجازة Arabic Ejaza",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Arabic-Ejaza.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "ديكو تايب ثلث Deco Type Thuluth II",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Deco-Type-Thuluth-II.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "جي اس اس تو GE SS Two Bold",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/GE-SS-Two-Bold.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "جي تصميم GE Tasmeem Medium",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/GE-Tasmeem-Medium.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "شوريس Shores",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Shores.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "اميليو Amelliyo Personal Use",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Amelliyo-Personal-Use.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "روك مولد Rackmold",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Rackmold.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "امونغ Among",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Among.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "فرشاة خط يد كامالين هاندبرش Kamaline Handbrush",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Kamaline-Handbrush.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "سيكسرو Sixrow",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Sixrow.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "سيكسرو مونو Sixrow Mono",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Sixrow-Mono.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "ريفتون ستايكشن Rifton Staycation",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Rifton-Staycation.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "رومي Rome",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Rome.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "سندي سوسايتي Sunday Society",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Sunday-Society.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "ايريلي بوتري Aurelle Puttri",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Aurelle-Puttri.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "فيتشر Feature",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Feature.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "انشيجو Inchigo",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Inchigo.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "سمبل ريسون The Simple Reason",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/The-Simple-Reason.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "باركين Parken",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Parken.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "محمد دولة Mohammad Dawlat",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Mohammad-Dawlat.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "الاميري Amiri Bold Slanted",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Amiri-Bold-Slanted.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "جي اف فلات JF Flat Regular",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/JF-Flat-Regular.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "نيريزي Neirizi",
+      "url": "https://github.com/mohamed2014arrass-cyber/bdeea-larafonts/raw/refs/heads/main/fonts/Neirizi.ttf",
+      "format": "truetype"
+    }
+  ],
+  "emojis": [
+    {
+      "name": "Noto Color Emoji",
+      "url": "https://github.com/rooootdev/larafonts/raw/refs/heads/main/emojis/notocoloremoji.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "Open Moji Black",
+      "url": "https://github.com/rooootdev/larafonts/raw/refs/heads/main/emojis/openmojiblack.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "Open Moji Color",
+      "url": "https://github.com/rooootdev/larafonts/raw/refs/heads/main/emojis/openmojicolor.ttf",
+      "format": "truetype"
+    },
+    {
+      "name": "Twemoji",
+      "url": "https://github.com/rooootdev/larafonts/raw/refs/heads/main/emojis/twemoji.ttf",
+      "format": "truetype"
+    }
+  ]
+}
